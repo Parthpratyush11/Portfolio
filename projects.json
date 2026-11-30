@@ -1,0 +1,552 @@
+[
+  {
+    "slug": "chromasignal",
+    "title": "ChromaSignal — Brand Colour Intelligence",
+    "category": "Data Applications",
+    "stage": "Application source",
+    "source": "ChromaSignal-Complete-Source-and-Datasets(1).zip → ChromaSignal/",
+    "blurb": "ChromaSignal is an explainable brand-colour intelligence application that turns marketing objectives into recommended palette directions.",
+    "tools": [
+      "Python",
+      "React",
+      "TypeScript",
+      "Next.js",
+      "FastAPI",
+      "TF-IDF",
+      "CIELAB",
+      "Data validation"
+    ],
+    "featured": true,
+    "accent": "prism",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/chromasignal-project-summary.pdf",
+    "summary_excerpt": "ChromaSignal is an explainable brand-colour intelligence application that turns marketing objectives into recommended palette directions. It combines colour associations, cultural meanings, emotional signals and observed brand-colour data from three original datasets developed through academic research. The model contains 462 colour profiles, including 105 canonical records and 357 derived tonal variants, backed by a collection of 688 brand records and 1,971 valid brand-colour observations. The project combines my interests in marketing and data science. I built the foundational datasets from scholarly reading and brand research, then developed an interactive React workspace, TypeScript recommendation endpoint and alternative Python FastAPI service. The hybrid rules and text-similarity approach supports transparent design decisions rather than training a predictive neural network.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/ChromaSignal_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "trv-trading-desk",
+    "title": "Trading Desk — Event-Driven Simulation",
+    "category": "Engineering & Systems",
+    "stage": "Engineering prototype",
+    "source": "TRV (1).zip → TRV /TRV-project/",
+    "blurb": "The TRADING DESK is a simulated algorithmic trading system designed to provide two-sided liquidity while limiting the combined exposure of three trading processes.",
+    "tools": [
+      "Go",
+      "Python",
+      "Docker Compose",
+      "NATS",
+      "Unit testing",
+      "Risk controls"
+    ],
+    "featured": true,
+    "accent": "teal",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/trv-trading-desk-project-summary.pdf",
+    "summary_excerpt": "The TRADING DESK is a simulated algorithmic trading system designed to provide two-sided liquidity while limiting the combined exposure of three trading processes. It consists of a Go quoter and coordinator, a Python taker and a Python hedger. All three communicate with a supplied exchange through NATS, while Docker Compose manages the services and sample market. The system uses confirmed exchange executions to update its positions and cash balances rather than treating order acknowledgements as completed trades. The project evaluates two objectives: reliable, low-risk coordination and profitable quoting. Recorded tests and integrated sessions demonstrate bounded inventory and clean reconciliation in the observed cases. Profitability was not established; the retained adaptive strategy is the strongest operational baseline, not a proven profitable trading system.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Trading_Desk_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "rag-chatbot",
+    "title": "RAG Chatbot",
+    "category": "Generative AI",
+    "stage": "Executed notebook",
+    "source": "Archive(6).zip → 18_Chat_with_Your_Knowledge_Base_Building_a_Powerful_RAG_Chatbot.zip",
+    "blurb": "This project builds a retrieval-augmented generation (RAG) chatbot that answers questions about hospital experiences from patient-review records.",
+    "tools": [
+      "Python",
+      "LangChain",
+      "Chroma",
+      "Google Gemini",
+      "Embeddings",
+      "Gradio"
+    ],
+    "featured": true,
+    "accent": "blue",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/rag-chatbot-project-summary.pdf",
+    "summary_excerpt": "This project builds a retrieval-augmented generation (RAG) chatbot that answers questions about hospital experiences from patient-review records. The system combines LangChain, Google Gemini, Chroma and Gradio, allowing users to ask questions in ordinary language rather than searching every review manually. The supplied CSV contains 1,005 review records across 30 hospital labels. The project demonstrates contextual question answering and a working saved response about staff communication, while indexing and operational reliability remain incomplete.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/RAG_Chatbot_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "natural-language-sql",
+    "title": "Natural Language to SQL Generator",
+    "category": "Generative AI",
+    "stage": "Executed notebook",
+    "source": "Archive(6).zip → 15_Talk_to_Your_Data_Building_a_Natural_Language_to_SQL_Generator.ipynb",
+    "blurb": "This project develops an AI-powered interface that translates English questions into SQLite queries.",
+    "tools": [
+      "Python",
+      "SQLite",
+      "SQL",
+      "Gemini API",
+      "Prompt engineering",
+      "Pandas"
+    ],
+    "featured": true,
+    "accent": "violet",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/natural-language-sql-project-summary.pdf",
+    "summary_excerpt": "This project develops an AI-powered interface that translates English questions into SQLite queries. Gemini 2.5 Flash interprets each question using a prompt containing the e-commerce database schema and examples. Python then executes successful SQL statements and returns the results as Pandas tables. The database uses synthetic customer, product and order data. Five recorded questions successfully return results, while one produces a clarification request.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Text2SQL_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "smart-ocr",
+    "title": "Smart OCR Bot",
+    "category": "AI & Automation",
+    "stage": "Executed notebook",
+    "source": "Archive(6).zip → 16_Intelligent_Document_Automation_Building_a_Smart_OCR_Bot.ipynb",
+    "blurb": "Smart OCR Bot investigates how scanned receipts can be converted into structured information using computer vision and generative AI.",
+    "tools": [
+      "Python",
+      "OpenCV",
+      "Tesseract",
+      "Pytesseract",
+      "Gemini API",
+      "SROIE"
+    ],
+    "featured": true,
+    "accent": "gold",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/smart-ocr-project-summary.pdf",
+    "summary_excerpt": "Smart OCR Bot investigates how scanned receipts can be converted into structured information using computer vision and generative AI. OpenCV prepares each image, Tesseract converts visible characters into machine-readable text, and Gemini 1.5 Flash extracts the company, date, address and total into a JSON record. The project uses the SROIEv2 receipt dataset, which contains image files, text bounding boxes and annotated entity values. The recorded experiments demonstrate successful image preprocessing and text extraction for batches of 20 receipts. Eight JSON outputs were saved before the ninth model request encountered an overload error. The prototype establishes the basic workflow but does not yet demonstrate verified extraction accuracy.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Smart_OCR_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "house-price-prediction",
+    "title": "Predicting Housing Market Trends with AI",
+    "category": "Machine Learning",
+    "stage": "Executed notebook",
+    "source": "Archive(5).zip → 3. Predicting Housing Market Trends with AI.ipynb",
+    "blurb": "This project uses machine learning to estimate the sale price of residential properties from historical housing records.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Regression",
+      "Feature engineering",
+      "Seaborn"
+    ],
+    "featured": false,
+    "accent": "rose",
+    "visuals": [
+      "assets/img/notebook-outputs/house-price-prediction-02.png",
+      "assets/img/notebook-outputs/house-price-prediction-03.png"
+    ],
+    "summary_pdf": "assets/project-summaries/house-price-prediction-project-summary.pdf",
+    "summary_excerpt": "This project uses machine learning to estimate the sale price of residential properties from historical housing records. The dataset, sourced from Kaggle’s House Prices: Advanced Regression Techniques competition, contains 1,460 labelled homes and 1,459 homes without supplied sale prices. It includes attributes such as neighbourhood, living area, building quality, age and garage capacity. The research combines exploratory data analysis, missing-value treatment, feature engineering, categorical encoding and supervised regression to turn these attributes into price predictions. The approach compares the implementation of a linear-regression baseline with an XGBoost model. The recorded XGBoost validation result is RMSE 0.1315, MAE 0.0858 and R² 0.9073 on log- transformed prices. The project estimates individual property values rather than forecasting the future direction of the entire housing market.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Housing_Market_AI_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "customer-segmentation",
+    "title": "Smart Segmentation Customer Personas",
+    "category": "Machine Learning",
+    "stage": "Executed notebook",
+    "source": "Archive(5).zip → 5_Smart_Segmentation_Unlocking_Customer_Personas_with_AI.ipynb",
+    "blurb": "This project uses unsupervised machine learning to identify distinct customer groups from a mall dataset containing 200 records.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "K-Means",
+      "Hierarchical clustering",
+      "Plotly"
+    ],
+    "featured": false,
+    "accent": "purple",
+    "visuals": [
+      "assets/img/notebook-outputs/customer-segmentation-04.png",
+      "assets/img/notebook-outputs/customer-segmentation-07.png"
+    ],
+    "summary_pdf": "assets/project-summaries/customer-segmentation-project-summary.pdf",
+    "summary_excerpt": "This project uses unsupervised machine learning to identify distinct customer groups from a mall dataset containing 200 records. Customers are segmented using annual income, spending score and age. Two K- Means models produce five income–spending segments and four age–spending segments, while a hierarchical clustering dendrogram supports the five-group income–spending solution. The aim is to turn customer attributes into interpretable personas that can inform targeted marketing experiments.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Smart_Segmentation_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "titanic-exploratory-analysis",
+    "title": "Data Storytelling Analysing Survival on the Titanic",
+    "category": "Data Analytics",
+    "stage": "Notebook study",
+    "source": "Archive(5).zip → 1_Data_Storytelling_Analysing_Survival_on_the_Titanic.ipynb",
+    "blurb": "This project examines a historical passenger dataset to investigate which recorded characteristics are associated with survival on the Titanic.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Seaborn",
+      "Matplotlib",
+      "EDA"
+    ],
+    "featured": false,
+    "accent": "blue",
+    "visuals": [
+      "assets/img/notebook-outputs/titanic-exploratory-analysis-08.png",
+      "assets/img/notebook-outputs/titanic-exploratory-analysis-10.png"
+    ],
+    "summary_pdf": "assets/project-summaries/titanic-exploratory-analysis-project-summary.pdf",
+    "summary_excerpt": "This project examines a historical passenger dataset to investigate which recorded characteristics are associated with survival on the Titanic. It follows a practical exploratory data analysis sequence: load the dataset, identify incomplete fields, clean selected variables, visualize distributions, compare survival rates across passenger groups and create features that summarize family structure and passenger titles. The outcome is an evidence-based explanation of patterns in 891 records, not a deployed prediction system. The analysis combines ten original chart figures with explanations of imputation, univariate analysis and feature engineering. Comparing within-group survival proportions, rather than raw counts alone, is central to understanding differences between passenger categories.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Titanic_In_Depth_Academic_Technical_Report.pdf"
+  },
+  {
+    "slug": "netflix-content-analysis",
+    "title": "Netflix's Content Strategy",
+    "category": "Data Analytics",
+    "stage": "Notebook study",
+    "source": "Archive(5).zip → 2_Cracking_the_Code_An_Inside_Look_at_Netflix's_Content_Strategy.ipynb",
+    "blurb": "This project explores a historical catalogue of Netflix movies and television shows to understand its content mix, how additions changed over time and which…",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Seaborn",
+      "Matplotlib",
+      "WordCloud",
+      "EDA"
+    ],
+    "featured": false,
+    "accent": "red",
+    "visuals": [
+      "assets/img/notebook-outputs/netflix-content-analysis-03.png",
+      "assets/img/notebook-outputs/netflix-content-analysis-04.png"
+    ],
+    "summary_pdf": "assets/project-summaries/netflix-content-analysis-project-summary.pdf",
+    "summary_excerpt": "This project explores a historical catalogue of Netflix movies and television shows to understand its content mix, how additions changed over time and which characteristics appear most often. The analysis covers 7,787 initial records across 12 columns, using Python, Pandas, Matplotlib, Seaborn and WordCloud. Preparing incomplete metadata, converting dates and separating multi-value genre and country fields makes it possible to produce meaningful visual comparisons across the catalogue. The work is an exploratory analysis of catalogue composition. It examines the types of titles recorded, when they were added, and how metadata such as genre, country, duration and maturity rating is distributed. It does not predict what viewers will watch or measure the commercial performance of Netflix content.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Netflix_Content_Strategy_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "customer-churn-feature-engineering",
+    "title": "Preventing Customer Churn with Feature Transformation",
+    "category": "Machine Learning",
+    "stage": "Executed notebook",
+    "source": "Archive(5).zip → 7_Preventing_Customer_Churn_with_Feature_Transformation.ipynb",
+    "blurb": "This project investigates whether transforming telecommunications customer data improves the ability to identify customers who are likely to leave.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Classification",
+      "Feature engineering",
+      "Pipelines"
+    ],
+    "featured": false,
+    "accent": "teal",
+    "visuals": [
+      "assets/img/notebook-outputs/customer-churn-feature-engineering-01.png"
+    ],
+    "summary_pdf": "assets/project-summaries/customer-churn-feature-engineering-project-summary.pdf",
+    "summary_excerpt": "This project investigates whether transforming telecommunications customer data improves the ability to identify customers who are likely to leave. A public dataset of 7,043 customer records contains service subscriptions, tenure, contract terms, billing information and a recorded churn outcome. Two logistic regression models are compared: one using the original cleaned features and another using engineered representations of tenure, service adoption and charges. A Random Forest ranks features and supports an exploratory selection step. The final recorded comparison shows a modest increase in accuracy from 80% to 81%, but churn F1 falls from 0.60 to 0.59. The experiment is valuable because it demonstrates how a change in feature representation can improve one metric while weakening another. It does not establish that customer churn was prevented.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Customer_Churn_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "passenger-demand-forecasting",
+    "title": "Air Passenger Demand Forecasting",
+    "category": "Data Analytics",
+    "stage": "Executed notebook",
+    "source": "Archive(5).zip → 6_Predicting_Future_Store_Sales_with_AI.ipynb",
+    "blurb": "This project examines monthly airline passenger demand from 1949 to 1960 and develops a forecasting workflow using ARIMA and SARIMA.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Statsmodels",
+      "ARIMA",
+      "SARIMA",
+      "Time series"
+    ],
+    "featured": false,
+    "accent": "indigo",
+    "visuals": [
+      "assets/img/notebook-outputs/passenger-demand-forecasting-05.png",
+      "assets/img/notebook-outputs/passenger-demand-forecasting-06.png"
+    ],
+    "summary_pdf": "assets/project-summaries/passenger-demand-forecasting-project-summary.pdf",
+    "summary_excerpt": "This project examines monthly airline passenger demand from 1949 to 1960 and develops a forecasting workflow using ARIMA and SARIMA. The historical series contains upward growth, recurring yearly fluctuations and larger seasonal swings at higher demand levels. The aim is to understand these patterns and estimate later demand using information available from earlier observations. The study compares a non-seasonal ARIMA(1,1,1) model with SARIMA(1,1,1)(1,1,1,12). The seasonal model more closely follows the annual pattern and records an RMSE of 53.04 in the original data units over the 1959–1960 test period. The source filename refers to store sales, but the implemented data and results concern airline passengers. The same approach may be adapted to retail demand forecasting.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Airline_Passenger_Forecasting_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "heart-disease-classification",
+    "title": "Heart Disease Predictor",
+    "category": "Machine Learning",
+    "stage": "Executed notebook",
+    "source": "Archive(5).zip → 4_AI_in_Healthcare_Building_a_Life_Saving_Heart_Disease_Predictor.ipynb",
+    "blurb": "Heart Disease Predictor investigates how recorded clinical attributes relate to heart-disease outcome categories.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Classification",
+      "KaggleHub",
+      "Seaborn"
+    ],
+    "featured": false,
+    "accent": "coral",
+    "visuals": [
+      "assets/img/notebook-outputs/heart-disease-classification-01.png",
+      "assets/img/notebook-outputs/heart-disease-classification-04.png"
+    ],
+    "summary_pdf": "assets/project-summaries/heart-disease-classification-project-summary.pdf",
+    "summary_excerpt": "Heart Disease Predictor investigates how recorded clinical attributes relate to heart-disease outcome categories. The study uses 920 patient records and 16 original variables from a UCI-derived dataset retrieved through Kaggle Hub. Exploratory analysis examines demographic and physiological characteristics before four classification algorithms are trained and compared using a common preprocessing pipeline. The experiment predicts five outcome categories, numbered 0–4, rather than a simple disease/no-disease label. Support Vector Machine (SVM) achieves the highest recorded test accuracy of approximately 59%. This result demonstrates the challenges of multiclass prediction on incomplete and imbalanced medical data, rather than establishing a clinically validated diagnostic tool.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Heart_Disease_Predictor_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "fashion-mnist-neural-networks",
+    "title": "Vision AI Fundamentals Building a Digit Recognizer from Scratch",
+    "category": "Computer Vision",
+    "stage": "Executed notebook",
+    "source": "Archive(4).zip → 8_Vision_AI_Fundamentals_Building_a_Digit_Recognizer_from_Scratch.ipynb",
+    "blurb": "This project compares three neural network architectures for recognizing clothing and footwear from grayscale Fashion-MNIST images.",
+    "tools": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "CNN",
+      "ANN",
+      "Matplotlib"
+    ],
+    "featured": false,
+    "accent": "purple",
+    "visuals": [
+      "assets/img/notebook-outputs/fashion-mnist-neural-networks-01.png",
+      "assets/img/notebook-outputs/fashion-mnist-neural-networks-03.png"
+    ],
+    "summary_pdf": "assets/project-summaries/fashion-mnist-neural-networks-project-summary.pdf",
+    "summary_excerpt": "This project compares three neural network architectures for recognizing clothing and footwear from grayscale Fashion-MNIST images. The training data comprise 60,000 images, with 10,000 images used for validation and evaluation. Each image has 28 × 28 pixels and belongs to one of ten classes. An artificial neural network, a basic CNN and a deeper CNN were trained from scratch using TensorFlow/Keras. The Basic CNN achieved the strongest recorded checkpoint result: 90.62% accuracy with loss approximately 0.26087, compared with 88.80% for the ANN and 90.07% for the deeper CNN. The purpose is to understand how architectural choices affect learning and classification, not to identify handwritten digits or deploy a commercial product.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Fashion_MNIST_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "cifar100-transfer-learning",
+    "title": "Advanced Vision AI Fast Tracking Image Classification with Transfer Learning",
+    "category": "Computer Vision",
+    "stage": "Executed notebook",
+    "source": "Archive(4).zip → 9_Advanced_Vision_AI_Fast_Tracking_Image_Classification_with_Transfer_Learning.ipynb",
+    "blurb": "Advanced Vision AI investigates how pretrained convolutional neural networks can be adapted to recognise images from the CIFAR-100 dataset.",
+    "tools": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "ResNet50",
+      "VGG16",
+      "MobileNetV2"
+    ],
+    "featured": false,
+    "accent": "cyan",
+    "visuals": [
+      "assets/img/notebook-outputs/cifar100-transfer-learning-01.png",
+      "assets/img/notebook-outputs/cifar100-transfer-learning-03.png"
+    ],
+    "summary_pdf": "assets/project-summaries/cifar100-transfer-learning-project-summary.pdf",
+    "summary_excerpt": "Advanced Vision AI investigates how pretrained convolutional neural networks can be adapted to recognise images from the CIFAR-100 dataset. The experiment uses ResNet50, VGG16 and MobileNetV2, each loaded with ImageNet weights and modified to predict 100 image categories. The standard dataset provides 50,000 training images and 10,000 test images, each measuring 32 × 32 pixels with three colour channels. After three training epochs per model, ResNet50 obtained the highest final validation accuracy of 45.47%, followed by VGG16 at 31.29% and MobileNetV2 at 27.58%. The project demonstrates how transfer learning, model-specific preprocessing and learning-history analysis can be combined to compare computer vision architectures. An additional Oxford Flowers 102 dataset was loaded, but the flower-classification experiment was not completed.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Advanced_Vision_AI_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "huggingface-multimodal-pipelines",
+    "title": "The AI Swiss Army Knife One Line Solutions with Hugging Face Pipelines",
+    "category": "Generative AI",
+    "stage": "Executed notebook",
+    "source": "Archive(4).zip → 11_The_AI_Swiss_Army_Knife__One_Line_Solutions_with_Hugging_Face_Pipelines.ipynb",
+    "blurb": "This project explores eleven practical artificial intelligence capabilities using the Hugging Face Transformers library.",
+    "tools": [
+      "Python",
+      "Hugging Face",
+      "Transformers",
+      "NLP",
+      "Computer vision",
+      "Pillow"
+    ],
+    "featured": false,
+    "accent": "pink",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/huggingface-multimodal-pipelines-project-summary.pdf",
+    "summary_excerpt": "This project explores eleven practical artificial intelligence capabilities using the Hugging Face Transformers library. It applies pretrained models to written text and images, covering sentiment analysis, summarisation, question answering, named entity recognition, text generation, image classification, object detection, image segmentation, translation, zero-shot classification and image captioning. The emphasis is on integrating existing models rather than building or training new networks. Short text examples and a shared photograph provide a consistent way to understand the outputs. The experiments return extracted answers, category scores, generated sentences, bounding boxes, segmentation masks and a natural-language image caption. They also reveal why choosing a suitable model and checking the quality of its outputs matters.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Hugging_Face_Pipelines_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "tiny-stories-language-model",
+    "title": "Build Your Own GPT Creating a Custom Text Generation Engine",
+    "category": "Generative AI",
+    "stage": "Notebook prototype",
+    "source": "Archive(4).zip → 14_Build_Your_Own_GPT_Creating_a_Custom_Text_Generation_Engine.ipynb",
+    "blurb": "This project explores how a small GPT-2-style language model can be built and trained to produce simple fictional stories.",
+    "tools": [
+      "Python",
+      "PyTorch",
+      "Transformers",
+      "Hugging Face Datasets",
+      "Tokenisation"
+    ],
+    "featured": false,
+    "accent": "rose",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/tiny-stories-language-model-project-summary.pdf",
+    "summary_excerpt": "This project explores how a small GPT-2-style language model can be built and trained to produce simple fictional stories. It uses the TinyStories training corpus, a GPT-2 tokenizer and a custom four- layer transformer initialized from configuration rather than pretrained decoder weights. The study connects streaming data preparation, tokenization, model training, checkpointing and text generation in one Python workflow. Eleven completed training epochs are recorded, with average loss falling from 1.4778 to 1.1167.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Custom_GPT_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "neural-style-transfer-notes",
+    "title": "Creative AI Generating Art with Neural Style Transfer",
+    "category": "Computer Vision",
+    "stage": "Research brief (no recorded execution)",
+    "source": "Archive(4).zip → Creative_AI_Generating_Art_with_Neural_Style_Transfer.ipynb",
+    "blurb": "Research brief on generating ten controlled face variations with a pretrained GAN and latent direction; implementation results are not included in the supplied notebook.",
+    "tools": [
+      "Generative models",
+      "Reference research",
+      "Notebook"
+    ],
+    "featured": false,
+    "accent": "pink",
+    "visuals": [],
+    "report_sections": 6,
+    "summary_excerpt": "This research-stage project explores how a pretrained GAN and a compatible latent direction could create ten controlled face-image variations. The supplied notebook contains the assignment and references, but no executed model or generated results.",
+    "summary_pdf": "assets/project-summaries/creative-ai-neural-style-transfer-project-summary.pdf",
+    "academic_report": "assets/academic-reports/Creative_AI_GAN_Latent_Editing_Research_Report.pdf"
+  },
+  {
+    "slug": "yolo-object-detection",
+    "title": "Object Detection with YOLO",
+    "category": "Computer Vision",
+    "stage": "Notebook prototype",
+    "source": "Archive(4).zip → Object_Detection_with_YOLO.ipynb",
+    "blurb": "This project explores computer vision through two practical image-detection demonstrations.",
+    "tools": [
+      "Python",
+      "OpenCV",
+      "Ultralytics",
+      "YOLOv8",
+      "Computer vision"
+    ],
+    "featured": false,
+    "accent": "cyan",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/yolo-object-detection-project-summary.pdf",
+    "summary_excerpt": "This project explores computer vision through two practical image-detection demonstrations. A classical Haar Cascade detector identifies candidate faces and eyes in a local photograph, while a pretrained YOLOv8 Nano model identifies objects in a public example image. The YOLO result contains two person predictions and one tie prediction. Both the command-line and Python interfaces produce annotated outputs. The project focuses on using existing models rather than training a new detector.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/YOLO_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "nifty50-stock-prediction",
+    "title": "Stock Price Prediction NIfty 50",
+    "category": "Machine Learning",
+    "stage": "Notebook prototype",
+    "source": "Archive(4).zip → Stock_Price_Prediction_NIfty_50.ipynb",
+    "blurb": "This project compares one-step NIFTY 50 index-level prediction using historical OHLC observations, classical regression models and recurrent neural networks.",
+    "tools": [
+      "Python",
+      "Scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "TensorFlow",
+      "LSTM"
+    ],
+    "featured": false,
+    "accent": "gold",
+    "visuals": [
+      "assets/img/notebook-outputs/nifty50-stock-prediction-01.png",
+      "assets/img/notebook-outputs/nifty50-stock-prediction-02.png"
+    ],
+    "report_sections": 6,
+    "summary_excerpt": "An exploratory NIFTY 50 forecasting benchmark across 32 price-series/lookback datasets and a grid of 416 planned configurations. Linear Regression and Ridge using 30 High-price observations tied at a recorded test MAE of 46.97 index points. Scores come from overlapping, randomly partitioned historical windows and do not establish future trading performance.",
+    "summary_pdf": "assets/project-summaries/nifty50-stock-prediction-project-summary.pdf",
+    "academic_report": "assets/academic-reports/Nifty50_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "crawl4ai-web-research",
+    "title": "Intelligent Internet Search Engine",
+    "category": "AI & Automation",
+    "stage": "Research / code examples",
+    "source": "Archive(6).zip → 17_Build_Your_Own_Intelligent_Internet_Search_Engine.ipynb",
+    "blurb": "Intelligent Internet Search Engine explores how web information can be acquired and transformed into structured content using Python and Crawl4AI.",
+    "tools": [
+      "Python",
+      "Crawl4AI",
+      "AsyncIO",
+      "Web scraping",
+      "LLM extraction"
+    ],
+    "featured": false,
+    "accent": "blue",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/crawl4ai-web-research-project-summary.pdf",
+    "summary_excerpt": "Intelligent Internet Search Engine explores how web information can be acquired and transformed into structured content using Python and Crawl4AI. It introduces a browser-backed crawler, a CSS-based job- listing extraction example, a prompt-based AI news example and a breadth-first Wikipedia crawling example. The project is focused on the data collection layer needed by intelligent research tools, rather than a complete query-ranking search engine. The available execution record confirms the installation of Crawl4AI 0.7.4. The example scripts are written but their crawl outputs are not saved, so successful extraction or search performance has not been established.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Intelligent_Internet_Search_Engine_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "crewai-agent-workflows",
+    "title": "Autonomous Market Analyst Building AI Agents for Deep Research",
+    "category": "Generative AI",
+    "stage": "Research / prototype",
+    "source": "Archive(6).zip → 19_Autonomous_Market_Analyst_Building_AI_Agents_for_Deep_Research.ipynb",
+    "blurb": "The Autonomous Market Analyst explores how AI agents can collaborate to research a technology market and turn their findings into a readable article.",
+    "tools": [
+      "Python",
+      "CrewAI",
+      "Agent orchestration",
+      "LLMs",
+      "Research workflows"
+    ],
+    "featured": false,
+    "accent": "violet",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/crewai-agent-workflows-project-summary.pdf",
+    "summary_excerpt": "The Autonomous Market Analyst explores how AI agents can collaborate to research a technology market and turn their findings into a readable article. Built with CrewAI, Gemini 1.5 Flash and the Serper search tool, the project separates research from writing. The Market Researcher investigates AI industry trends, and the Content Writer transforms the results into a Markdown blog post for a non-technical audience. A recorded run completes both tasks and confirms that the article was saved to blog_post.md.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/Autonomous_Market_Analyst_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "browser-use-automation",
+    "title": "AI Browser Agent",
+    "category": "AI & Automation",
+    "stage": "Research / code examples",
+    "source": "Archive(6).zip → 20_Web_Automation_on_Autopilot_Building_an_AI_Browser_Agent.ipynb",
+    "blurb": "This project explores a more flexible way to automate web browsing using a large language model.",
+    "tools": [
+      "Python",
+      "browser-use",
+      "Gemini",
+      "Browser automation",
+      "AsyncIO"
+    ],
+    "featured": false,
+    "accent": "teal",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/browser-use-automation-project-summary.pdf",
+    "summary_excerpt": "This project explores a more flexible way to automate web browsing using a large language model. Instead of writing a separate set of exact browser commands for every task, a user can describe a goal in ordinary language. The proposed system uses Google Gemini for decision-making and Browser Use with a browser automation layer to navigate pages, interact with elements and return information. The project includes technical instructions and sample scripts for search, form filling, data extraction and multi-step research. It also describes a Docker-based Web UI that would allow the agent to be operated through a local interface. These are design and implementation examples; no successful task execution or measured performance is recorded.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/AI_Browser_Agent_In_Depth_Report.pdf"
+  },
+  {
+    "slug": "n8n-newsletter-pipeline",
+    "title": "AI Powered Newsletter Pipeline on n8n",
+    "category": "AI & Automation",
+    "stage": "Research / workflow notes",
+    "source": "Archive(6).zip → 21_Building_an_AI_Powered_Newsletter_Pipeline_on_n8n.ipynb",
+    "blurb": "The AI-powered newsletter project explores how n8n can automate recurring information- processing tasks using connected nodes.",
+    "tools": [
+      "n8n",
+      "Docker",
+      "Workflow automation",
+      "AI concepts"
+    ],
+    "featured": false,
+    "accent": "gold",
+    "visuals": [],
+    "summary_pdf": "assets/project-summaries/n8n-newsletter-pipeline-project-summary.pdf",
+    "summary_excerpt": "The AI-powered newsletter project explores how n8n can automate recurring information- processing tasks using connected nodes. The goal is to create a structured workflow in which content can be collected, prepared, filtered and eventually transformed into a newsletter with AI assistance. Rather than performing every task manually, the approach separates recurring operations into a visual sequence that can be tested and adjusted. The project material establishes the fundamentals of triggers, filters, actions and persistence, provides Docker setup instructions and links to example AI newsletter workflows. The available screenshot illustrates a basic n8n workflow, not a completed newsletter. The referenced newsletter workflow exports and delivery results are not included, so the end-to-end newsletter process remains a proposed implementation.",
+    "report_sections": 6,
+    "academic_report": "assets/academic-reports/AI_Newsletter_In_Depth_Report.pdf"
+  }
+]
